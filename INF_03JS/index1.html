@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="zadanie">
+    <button onclick="gracjan()">Dodaj zadanie</button>
+    <ul id="zadania">
+        
+    </ul>
+    <script>
+        function gracjan(){
+            let input = document.getElementById("zadanie").value
+            let li = document.createElement("li")
+            li.textContent = input
+            document.getElementById("zadania").appendChild(li)
+        }
+    </script>
+</body>
+</html>
